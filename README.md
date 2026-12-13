@@ -9,11 +9,11 @@
 
 <br/>
 
-[![Closed trades](https://img.shields.io/badge/closed_trades-22-0F9488?style=flat-square)](#-the-full-log)
-[![Wins and losses](https://img.shields.io/badge/wins_·_losses-11_·_11-57606A?style=flat-square)](#-scoreboard)
-[![Net after costs](https://img.shields.io/badge/net_after_costs-−53.90_USD-CF222E?style=flat-square)](#-scoreboard)
+[![Closed trades](https://img.shields.io/badge/closed_trades-23-0F9488?style=flat-square)](#-the-full-log)
+[![Wins and losses](https://img.shields.io/badge/wins_·_losses-12_·_11-57606A?style=flat-square)](#-scoreboard)
+[![Net after costs](https://img.shields.io/badge/net_after_costs-−46.27_USD-CF222E?style=flat-square)](#-scoreboard)
 [![Account](https://img.shields.io/badge/account-DEMO-1F2328?style=flat-square)](#-what-this-does-not-show)
-[![Updated](https://img.shields.io/badge/updated-2026--12--11-0F9488?style=flat-square)](#-scoreboard)
+[![Updated](https://img.shields.io/badge/updated-2026--12--13-0F9488?style=flat-square)](#-scoreboard)
 
 [![Follow @AwesomeDatWork](https://img.shields.io/badge/Follow-@AwesomeDatWork-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=AwesomeDatWork)
 
@@ -44,25 +44,34 @@ My feed is full of bots that "make thousands of dollars a day". So I built one, 
 
 ## 📊 Scoreboard
 
-Snapshot taken **2026-12-11 12:00 UTC**. Period: 2 to 11 December 2026. Account currency: USD. Starting balance: about 10,000 (demo money).
+Snapshot taken **2026-12-13 14:00 UTC**. Period: 2 to 11 December 2026 (no trades over the weekend). Account currency: USD. Starting balance: about 10,000 (demo money).
 
 | | |
 |---|---:|
-| Closed positions | **22** |
-| Wins · losses | **11 · 11** |
-| Gross result on closed positions | −19.14 |
-| Commission, swap and fees | −34.76 |
-| **Net result on closed positions** | **−53.90** |
-| Average winning position | +19.67 |
+| Closed positions | **23** |
+| Wins · losses | **12 · 11** |
+| Gross result on closed positions | −8.01 |
+| Commission, swap and fees | −38.26 |
+| **Net result on closed positions** | **−46.27** |
+| Average winning position | +18.67 |
 | Average losing position | −24.57 |
-| Still open | 2 |
-| Account balance | 9,961.48 |
+| Still open | 3 |
+| Account balance | 9,950.36 |
 
 ### What the numbers say
 
-- **Half the trades won and the account still went down.** The average loss was larger than the average win.
-- **Costs did most of the damage.** Before costs the bot was down 19.14. Commission, swap and fees took another 34.76, which is 64% of the net loss.
-- **Ten days and 22 positions prove nothing** about whether the strategy works. They do show how far a real log sits from a screenshot of one good day.
+- **More than half the trades won and the account still went down.** The average loss was larger than the average win.
+- **Costs did most of the damage.** Before costs the bot was down 8.01. Commission, swap and fees took another 38.26, which is 83% of the net loss.
+- **Ten days and 23 positions prove nothing** about whether the strategy works. They do show how far a real log sits from a screenshot of one good day.
+
+### Snapshot history
+
+Earlier snapshots stay here, so a number quoted from this repo can still be checked after the log moves on.
+
+| Snapshot (UTC) | Closed | Wins · losses | Net after costs |
+|---|---:|---:|---:|
+| 2026-12-11 12:00 | 22 | 11 · 11 | −53.90 |
+| 2026-12-13 14:00 | 23 | 12 · 11 | −46.27 |
 
 ---
 
@@ -96,6 +105,8 @@ One row per position, in the order they were opened. `net` is profit after commi
 | P022 | ABBV | long | 12-10 17:59 | — | +17.40 | −0.23 | **+17.17** | ⏳ open |
 | P023 | BTCUSDT | short | 12-11 02:15 | 12-11 10:02 | +14.84 | −0.44 | **+14.40** | 🟢 |
 | P024 | XNGUSD | long | 12-11 10:45 | 12-11 11:53 | +10.83 | −3.50 | **+7.33** | 🟢 |
+| P025 | XNGUSD | long | 12-11 13:30 | 12-11 14:02 | +11.13 | −3.50 | **+7.63** | 🟢 |
+| P026 | NOKJPY | short | 12-11 14:30 | — | 0.00 | −18.75 | **−18.75** | ⏳ open |
 
 Open positions show what has been realised so far (a partial take-profit, or the opening fee). They are not counted in the scoreboard.
 
