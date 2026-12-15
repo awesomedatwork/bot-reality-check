@@ -9,11 +9,11 @@
 
 <br/>
 
-[![Closed trades](https://img.shields.io/badge/closed_trades-23-0F9488?style=flat-square)](#-the-full-log)
-[![Wins and losses](https://img.shields.io/badge/wins_·_losses-12_·_11-57606A?style=flat-square)](#-scoreboard)
-[![Net after costs](https://img.shields.io/badge/net_after_costs-−46.27_USD-CF222E?style=flat-square)](#-scoreboard)
+[![Closed trades](https://img.shields.io/badge/closed_trades-28-0F9488?style=flat-square)](#-the-full-log)
+[![Wins and losses](https://img.shields.io/badge/wins_·_losses-14_·_14-57606A?style=flat-square)](#-scoreboard)
+[![Net after costs](https://img.shields.io/badge/net_after_costs-−72.55_USD-CF222E?style=flat-square)](#-scoreboard)
 [![Account](https://img.shields.io/badge/account-DEMO-1F2328?style=flat-square)](#-what-this-does-not-show)
-[![Updated](https://img.shields.io/badge/updated-2026--12--13-0F9488?style=flat-square)](#-scoreboard)
+[![Updated](https://img.shields.io/badge/updated-2026--12--15-0F9488?style=flat-square)](#-scoreboard)
 
 [![Follow @AwesomeDatWork](https://img.shields.io/badge/Follow-@AwesomeDatWork-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=AwesomeDatWork)
 
@@ -44,25 +44,25 @@ My feed is full of bots that "make thousands of dollars a day". So I built one, 
 
 ## 📊 Scoreboard
 
-Snapshot taken **2026-12-13 14:00 UTC**. Period: 2 to 11 December 2026 (no trades over the weekend). Account currency: USD. Starting balance: about 10,000 (demo money).
+Snapshot taken **2026-12-15 15:12 UTC**. Period: 2 to 15 December 2026. Account currency: USD. Starting balance: about 10,000 (demo money).
 
 | | |
 |---|---:|
-| Closed positions | **23** |
-| Wins · losses | **12 · 11** |
-| Gross result on closed positions | −8.01 |
-| Commission, swap and fees | −38.26 |
-| **Net result on closed positions** | **−46.27** |
-| Average winning position | +18.67 |
-| Average losing position | −24.57 |
+| Closed positions | **28** |
+| Wins · losses | **14 · 14** |
+| Gross result on closed positions | −29.34 |
+| Commission, swap and fees | −43.21 |
+| **Net result on closed positions** | **−72.55** |
+| Average winning position | +17.44 |
+| Average losing position | −22.62 |
 | Still open | 3 |
-| Account balance | 9,950.36 |
+| Account balance | 9,919.24 |
 
 ### What the numbers say
 
-- **More than half the trades won and the account still went down.** The average loss was larger than the average win.
-- **Costs did most of the damage.** Before costs the bot was down 8.01. Commission, swap and fees took another 38.26, which is 83% of the net loss.
-- **Ten days and 23 positions prove nothing** about whether the strategy works. They do show how far a real log sits from a screenshot of one good day.
+- **Half the trades won and the account still went down.** The average loss was larger than the average win.
+- **Costs did most of the damage.** Before costs the bot was down 29.34. Commission, swap and fees took another 43.21, which is 60% of the net loss.
+- **Two weeks and 28 positions prove nothing** about whether the strategy works. They do show how far a real log sits from a screenshot of one good day.
 
 ### Snapshot history
 
@@ -72,6 +72,7 @@ Earlier snapshots stay here, so a number quoted from this repo can still be chec
 |---|---:|---:|---:|
 | 2026-12-11 12:00 | 22 | 11 · 11 | −53.90 |
 | 2026-12-13 14:00 | 23 | 12 · 11 | −46.27 |
+| 2026-12-15 15:12 | 28 | 14 · 14 | −72.55 |
 
 ---
 
@@ -102,11 +103,16 @@ One row per position, in the order they were opened. `net` is profit after commi
 | P019 | BABA | long | 12-09 14:45 | 12-09 19:05 | −26.40 | −3.96 | **−30.36** | 🔴 |
 | P020 | BABA | long | 12-09 15:45 | 12-09 19:00 | −8.80 | −1.32 | **−10.12** | 🔴 |
 | P021 | AUS200 | short | 12-09 19:15 | 12-11 01:55 | +12.33 | −0.22 | **+12.11** | 🟢 |
-| P022 | ABBV | long | 12-10 17:59 | — | +17.40 | −0.23 | **+17.17** | ⏳ open |
+| P022 | ABBV | long | 12-10 17:59 | 12-14 14:41 | +16.88 | −1.09 | **+15.79** | 🟢 |
 | P023 | BTCUSDT | short | 12-11 02:15 | 12-11 10:02 | +14.84 | −0.44 | **+14.40** | 🟢 |
 | P024 | XNGUSD | long | 12-11 10:45 | 12-11 11:53 | +10.83 | −3.50 | **+7.33** | 🟢 |
 | P025 | XNGUSD | long | 12-11 13:30 | 12-11 14:02 | +11.13 | −3.50 | **+7.63** | 🟢 |
-| P026 | NOKJPY | short | 12-11 14:30 | — | 0.00 | −18.75 | **−18.75** | ⏳ open |
+| P026 | NOKJPY | short | 12-11 14:30 | — | +15.01 | −21.32 | **−6.31** | ⏳ open |
+| P027 | AMZN | long | 12-14 14:44 | 12-14 17:26 | −12.70 | −0.18 | **−12.88** | 🔴 |
+| P028 | MRK | short | 12-14 17:30 | 12-14 20:30 | −6.85 | −0.10 | **−6.95** | 🔴 |
+| P029 | LI | long | 12-14 20:30 | 12-15 14:30 | +7.14 | −2.83 | **+4.31** | 🟢 |
+| P030 | ANT | long | 12-15 14:45 | 12-15 14:49 | −25.80 | −0.75 | **−26.55** | 🔴 |
+| P031 | AAPL | short | 12-15 15:00 | — | 0.00 | −0.11 | **−0.11** | ⏳ open |
 
 Open positions show what has been realised so far (a partial take-profit, or the opening fee). They are not counted in the scoreboard.
 
@@ -141,7 +147,7 @@ Run it against your own terminal to get the same tables for your own bot.
 ## 🚫 What this does not show
 
 - **Live results.** A demo account fills orders more kindly than a live one. Slippage and rejected orders are missing.
-- **A long enough record.** Ten days cannot tell skill from luck in either direction.
+- **A long enough record.** Two weeks cannot tell skill from luck in either direction.
 - **A reason to copy anything.** Nothing here is advice. I would not run this bot with real money in its current state.
 - **A backtest.** Backtests will be published separately and labelled as backtests.
 
